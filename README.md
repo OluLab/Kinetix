@@ -12,7 +12,7 @@ It does five jobs:
 > This is **not** a native Xcode/Swift App Store app. It's an installable web app: you open it in Safari and
 > *Add to Home Screen*, and it then runs full-screen and offline like an app.
 
-**Live app:** https://olulab.github.io/kinetix/ (open in Safari → Share → Add to Home Screen).
+**Live app:** https://olulab.github.io/Kinetix/ (open in Safari → Share → Add to Home Screen).
 Every push to `main` rebuilds and redeploys it automatically via GitHub Actions.
 
 All data stays **on the phone** (IndexedDB). Nothing is uploaded. Use Settings → Export backup now and then.
